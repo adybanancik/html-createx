@@ -1,0 +1,18 @@
+@each $name, $weight, $style in (
+  ("Light", 300, normal),
+  ("LightItalic", 300, italic),
+  ("Regular", 400, normal),
+  ("Italic", 400, italic),
+  ("Medium", 500, normal),
+  ("MediumItalic", 500, italic),
+  ("Bold", 700, normal),
+  ("BoldItalic", 700, italic)
+) {
+  @font-face {
+    font-family: "Ubuntu";
+    src: url("/fonts/Ubuntu-#{$name}.woff2") format("woff2");
+    font-weight: $weight;
+    font-style: $style;
+    font-display: swap;
+  }
+}

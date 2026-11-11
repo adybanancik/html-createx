@@ -3,6 +3,7 @@ body {
   position: relative;
   margin: 0;
   color: var(--text-color);
+  font-family: var(--font-1);
 
   background: white;
 }
@@ -64,6 +65,13 @@ input::-ms-clear {
 
 button {
   cursor: pointer;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
 }
 
 button::-moz-focus-inner {
