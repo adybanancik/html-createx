@@ -12,9 +12,11 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    z-index: -1;
+    z-index: 0;
   }
   .container {
+    position: relative;
+    z-index: 1;
     height: 100%;
   }
   &__content {
@@ -29,18 +31,23 @@
     }
   }
   &__title {
-    margin-bottom: 16px;
-    font-size: 64px;
+    margin-bottom: 24px;
+    color: #FFF;
+
+    /* display/1 */
+    font-size: 72px;
+    font-style: normal;
     font-weight: 700;
-    line-height: 1.4;
-    color: #fff;
+    line-height: 130%; /* 93.6px */
+    letter-spacing: 1px;
     @media screen and (max-width: 576px) {
       font-size: 36px;
       line-height: 1.2;
     }
   }
   &__text {
-    margin-bottom: 32px;
+    width: 595px;
+    margin-bottom: 61px;
     font-size: 20px;
     line-height: 1.6;
     color: #fff;
@@ -52,6 +59,6 @@
   &__footer {
     display: flex;
     align-items: center;
-    gap: 32px;
+    gap: 24px;
   }
 }
