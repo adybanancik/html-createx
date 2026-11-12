@@ -1,0 +1,40 @@
+.video {
+  position: relative;
+  min-height: 800px;
+
+  &__content {
+    padding-top: 120px;
+    padding-inline: clamp(20px, calc((100% - 800px) / 2), 560px);
+    text-align: center;
+  }
+
+  &__title {
+    color:var(--accent);
+    font-size: 46px;
+    font-weight: 700;
+    margin: 24px;
+  }
+
+  &__text {
+    color: var(--accent-hover);
+    margin: 0;
+    font-size: 18px;
+    font-weight: 400;
+  }
+
+  .container {
+    max-width: none;
+    padding-inline: 0;
+    position: relative;
+    z-index: 1;
+    height: 100%;
+  }
+
+  &__img {
+    display: block;
+    height: auto;
+    margin: 60px auto 0;
+  }
+
+
+}
