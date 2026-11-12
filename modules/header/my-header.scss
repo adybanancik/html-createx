@@ -2,14 +2,19 @@
   position: absolute;
   top: 0;
   left: 0;
-  display: block;
   width: 100%;
-  display: flex;
-  align-items: center;
-  gap: 64px;
   padding: 20px;
   background-color: #ffffff;
   z-index: 100;
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    gap: 64px;
+    width: 100%;
+    max-width: 1400px;
+    margin-inline: auto;
+  }
   &.scrolled {
     position: fixed;
     top: 0;

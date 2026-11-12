@@ -3,6 +3,11 @@
   gap: 32px;
   align-items: center;
 
+  @media screen and (min-width: 993px) {
+    > li:not(.main-menu__contact) + .main-menu__contact {
+      margin-left: 140px;
+    }
+  }
 
   @media screen and (max-width: 992px) {
     position: absolute;
@@ -17,6 +22,7 @@
   }
   a {
     padding: 8px 16px;
+    white-space: nowrap;
     color: #424551;
     border: 1px solid transparent;
     transition: all 0.4s;
