@@ -1,66 +1,33 @@
 .values-page {
-
- &__content {
-   text-align: center;
- }
-
-  &__title {
-    padding-top: 180px;
-    color: var(--accent);
-    font-size: 46px;
-    font-weight: 700;
-    margin:24px;
-  }
-
-  &__text {
-    color: var(--accent-hover);
-    font-size: 18px;
-    font-weight: 400;
-    margin: 60px;
-  }
-
+  padding-top: 180px;
+  &__content { text-align: center; }
+  &__title { margin-bottom: 24px; color: var(--accent); font-size: 46px; font-weight: 700; line-height: 1.3; }
+  &__text { margin-bottom: 60px; color: var(--accent-hover); font-size: 18px; line-height: 1.5; }
   &__icons {
-    font-size: 20px;
-    font-weight: 700;
-    margin: 8px auto;
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 285px));
-    justify-content: center;
-    align-items: start;
-    gap: 94px;
-
-    > li {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      min-width: 0;
-      text-align: center;
+    justify-content: space-between;
+    gap: 40px;
+    > li { position: relative; display: flex; flex-direction: column; align-items: center; min-width: 0; text-align: center; }
+    > li + li::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -94px;
+      width: 188px;
+      height: 1px;
+      background: url('/images/icons/values-divider.svg') center / 188px 1px no-repeat;
+      transform: rotate(90deg);
+      transform-origin: left top;
     }
-
   }
-
-  &__iconstitle {
-    margin-bottom: 8px;
-  }
-
-  &__iconstext {
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 26px;
-    text-align: center;
-    text-wrap: balance;
-    width: 100%;
-  }
-
-  &__iconsimage {
-    width: 48px;
-    height: 48px;
-    margin-bottom: 24px;
-  }
-
+  &__iconstitle { margin-bottom: 8px; color: var(--accent); font-size: 20px; font-weight: 700; line-height: 1.5; }
+  &__iconstext { width: 100%; color: var(--accent-hover); font-size: 16px; line-height: 1.6; }
+  &__iconsimage { width: 48px; height: 48px; margin-bottom: 24px; }
+  @media (max-width: 1199px) { &__icons > li + li::before { display: none; } }
   @media (max-width: 767px) {
-    &__icons {
-      grid-template-columns: minmax(0, 285px);
-    }
+    padding-top: 80px;
+    &__title { font-size: 30px; }
+    &__icons { grid-template-columns: minmax(0, 285px); justify-content: center; }
   }
 }

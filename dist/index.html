@@ -4,14 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Createx</title>
-    <script type="module" crossorigin src="./assets/index-DhI19Hpp.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C9niA_X8.css">
+    <script type="module" crossorigin src="./assets/index-C8NQpcbm.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D2zj3da-.css">
   </head>
   <body>
     <header class="my-header">
   <div class="my-header__inner">
   <div class="logo">
-    <img src="./images/icons/logo.svg" alt="" />
+    <img src="./images/icons/logo.svg" alt="Createx" />
   </div>
   <ul class="main-menu">
     <li>
@@ -31,12 +31,12 @@
     </li>
     <li class="main-menu__contact">
       <img src="./images/icons/iPhone.svg" alt="" />
-      <a href="#">Call us</a>
-      <p>(405)555-0128</p>
+      <a href="tel:+14055550128">Call us</a>
+      <p>(405) 555-0128</p>
     </li>
     <li class="main-menu__contact">
       <img src="./images/icons/Chat.svg" alt="" />
-      <a href="#">Talk to us</a>
+      <a href="mailto:hello@createx.com">Talk to us</a>
       <p>hello@createx.com</p>
     </li>
     </ul>
@@ -45,15 +45,17 @@
  <div class="home-intro">
   <img class="home-intro__img" src="./images/bg-image.jpg" alt=""
   width="1920" height="988" />
+  <img class="home-intro__arrow home-intro__arrow--prev" src="./images/icons/slider-prev.svg" alt="" width="48" height="48">
+  <img class="home-intro__arrow home-intro__arrow--next" src="./images/icons/slider-next.svg" alt="" width="48" height="48">
   <div class="container">
     <div class="home-intro__content">
-      <h1 class="home-intro__title">CREATE<span style="color:#FF5A30">X</span><br/>CONSTRUCTION</h1>
+      <h1 class="home-intro__title">CREATE<span >X</span><br/>CONSTRUCTION</h1>
       <p class="home-intro__text">
         Cras ultrices leo vitae non viverra. Fringilla nisi quisque consequat, dignissim vitae proin ipsum sed. Pellentesque nec turpis purus eget pellentesque integer ipsum elementum felis.
       </p>
       <footer class="home-intro__footer">
-        <a href="#" class="btn">Learn More About Us</a>
-        <a href="#" class="btn btn--orange">Submit Request</a>
+        <a href="#about-createx" class="btn">Learn More About Us</a>
+        <a href="#question-title" class="btn btn--orange">Submit Request</a>
       </footer>
       <ol class="home-intro__indicators" aria-label="Indicatori slide">
         <li class="home-intro__indicator home-intro__indicator--active" aria-current="true">01</li>
@@ -65,13 +67,17 @@
   </div>
 </div>
 
-    <div class="video">
+    <div class="video" id="about-createx">
         <div class="container">
             <div class="video__content">
                 <h1 class="video__title">We are Createx Construction Bureau</h1>
                 <p class="video__text">We are rightfully considered to be the best construction company in the USA.</p>
             </div>
-            <img class="video__img" src="./images/builders.svg" alt="">
+            <div class="video__media">
+                <img class="video__img" src="./images/builders.svg" alt="Construction workers on a building site" width="1230" height="500">
+                <img class="video__play" src="./images/icons/video-play.svg" alt="" width="80" height="80">
+                <img class="video__mute" src="./images/icons/video-mute.svg" alt="" width="40" height="40">
+            </div>
         </div>
     </div>
     <div class="values-page">
@@ -101,6 +107,29 @@
             </div>
         </div>
     </div>
+    
+    <section class="question-page" aria-labelledby="question-title">
+        <div class="container">
+        <div class="question-page__inner">
+            <h1 class="question-page__title" id="question-title">Want to know more? Ask us a question:</h1>
+            <form class="question-page__form" method="get">
+                <div class="question-page__field">
+                    <label for="question-name">Name</label>
+                    <input id="question-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+                </div>
+                <div class="question-page__field">
+                    <label for="question-phone">Phone</label>
+                    <input id="question-phone" name="phone" type="tel" placeholder="Your phone" autocomplete="tel" required>
+                </div>
+                <div class="question-page__field">
+                    <label for="question-message">Message</label>
+                    <input id="question-message" name="message" type="text" placeholder="Your message" required>
+                </div>
+                <button class="btn btn--orange question-page__send" type="submit">Send</button>
+            </form>
+        </div>
+        </div>
+    </section>
     <!--<h3>Footer</h3>-->
     
     <!--Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut-->

@@ -1,25 +1,18 @@
 .my-header {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
+  position: relative;
   padding: 20px;
-  background-color: #ffffff;
+  background: #fff;
   z-index: 100;
 
   &__inner {
     display: flex;
     align-items: center;
-    gap: 64px;
-    width: 100%;
-    max-width: 1400px;
+    gap: 60px;
+    max-width: 1230px;
+    min-height: 52px;
     margin-inline: auto;
   }
-  &.scrolled {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    background: #ffffff;
-  }
+
+  .logo { flex-shrink: 0; }
+  .logo img { display: block; }
 }

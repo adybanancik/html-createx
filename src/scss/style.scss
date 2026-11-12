@@ -8,3 +8,16 @@
 @use "@/modules/home-intro/home-intro";
 @use "@/modules/video/video";
 @use "@/modules/values/values";
+@use "@/modules/question-page/question-page";
+
+body::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background-color: green;
+  pointer-events: none;
+  z-index: 9999;
+}

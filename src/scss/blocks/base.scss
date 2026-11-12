@@ -2,7 +2,7 @@ body {
   height: 100%;
   position: relative;
   margin: 0;
-  color: var(--text-color);
+  color: var(--accent);
   font-family: var(--font-1);
 
   background: white;
@@ -45,8 +45,8 @@ p {
 
 .container {
   margin: 0 auto;
-  padding: 0 10px;
-  max-width: 1920px;
+  padding: 0 20px;
+  max-width: 1270px;
 }
 
 input[type="submit"]:disabled {
