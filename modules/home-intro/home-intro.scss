@@ -1,8 +1,8 @@
 .home-intro {
   position: relative;
-  height: 800px;
+  min-height: 800px;
   @media screen and (max-width: 576px) {
-    height: 600px;
+    min-height: 600px;
   }
   &__img {
     position: absolute;
@@ -20,23 +20,27 @@
     height: 100%;
   }
   &__content {
-    padding-top: 300px;
+    padding-top: 220px;
+    padding-left: 345px;
+    padding-bottom: 40px;
     @media screen and (max-width: 576px) {
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
-      padding-top: 0;
+      padding-top: 160px;
+      padding-left: 0;
       padding-bottom: 64px;
       height: 100%;
     }
   }
   &__title {
+    gap: 32px;
     margin-bottom: 24px;
     color: #FFF;
     font-size: 72px;
     font-style: normal;
     font-weight: 700;
-    line-height: 130%; /* 93.6px */
+    line-height: 130%;
     letter-spacing: 1px;
     @media screen and (max-width: 576px) {
       font-size: 36px;
@@ -45,6 +49,7 @@
   }
   &__text {
     width: 595px;
+    max-width: 100%;
     margin-bottom: 61px;
     font-size: 20px;
     line-height: 1.6;
@@ -56,6 +61,7 @@
   }
   &__footer {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 24px;
   }
@@ -81,4 +87,5 @@
       font-weight: 700;
     }
   }
+
 }
