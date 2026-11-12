@@ -1,0 +1,41 @@
+.services-section {
+   padding-top: 120px;
+
+  &__title {
+    font-size: 46px;
+    font-weight: 700;
+    color: var(--accent);
+    text-align: center;
+    margin-bottom: 24px;
+  }
+
+  &__text {
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--accent-hover);
+    text-align: center;
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+    margin-top: 60px;
+  }
+
+  &__card {
+    aspect-ratio: 1;
+    background: #fff;
+    border: 1px solid #e5e8ed;
+    box-shadow: 0 4px 12px rgb(30 33 44 / 5%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    img {
+      width: 52px;
+      height: 52px;
+      object-fit: contain;
+    }
+  }
+}
