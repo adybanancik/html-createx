@@ -11,6 +11,7 @@
 @use "@/modules/question-page/question-page";
 @use "@/modules/services-section/services-section";
 @use "@/modules/our-work/our-work";
+@use "@/modules/supported/supported";
 
 body::after {
   content: "";
