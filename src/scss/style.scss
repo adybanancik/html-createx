@@ -10,6 +10,7 @@
 @use "@/modules/values/values";
 @use "@/modules/question-page/question-page";
 @use "@/modules/services-section/services-section";
+@use "@/modules/our-work/our-work";
 
 body::after {
   content: "";
