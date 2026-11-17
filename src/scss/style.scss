@@ -12,6 +12,8 @@
 @use "@/modules/services-section/services-section";
 @use "@/modules/our-work/our-work";
 @use "@/modules/supported/supported";
+@use "@/modules/facts/facts";
+
 
 body::after {
   content: "";
