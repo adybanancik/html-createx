@@ -18,24 +18,72 @@
     margin-top: 30px;
   }
 
+  &__reviews {
+    position: relative;
+    margin-top: 144px;
+    min-height: 550px;
+  }
+
   &__about {
     font-size: 46px;
     font-weight: 700;
+    margin-top: 0;
+  }
+
+  .reviews-image {
+    margin-top: 60px;
   }
 
   &__text {
-
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 24px;
+    color: var(--accent-hover);
   }
 
   &__subtext {
-
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--accent);
   }
 
   &__subtext-text {
+    margin-top: 4px;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--accent-hover);
+  }
 
+  &__review-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 600px;
+    margin-top: 24px;
+  }
+
+  &__arrows {
+    display: flex;
+    gap: 24px;
+    margin-top: 27px; // 24px footer spacing + 27px = 51px below the text
   }
 
   .rew-icons {
+    display: block;
+  }
 
+  .reviews-image__mans {
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 4px;
+  }
+
+  @media (max-width: 1100px) {
+    .reviews-image__mans {
+      position: static;
+      display: block;
+      margin-top: 32px;
+    }
   }
 }
