@@ -1,12 +1,41 @@
 .supported-by {
-  margin-bottom: 205px;
+  margin-top: 205px;
+  background: #F4F5F6;
 
   &__title {
     text-align: center;
     color: var(--accent);
     font-size: 46px;
     font-weight: 700;
-    margin: 205px;
+    margin: 0;
+  }
+
+  &__company {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+  }
+
+  &__about {
+    font-size: 46px;
+    font-weight: 700;
+  }
+
+  &__text {
+
+  }
+
+  &__subtext {
+
+  }
+
+  &__subtext-text {
+
+  }
+
+  .rew-icons {
 
   }
 }
