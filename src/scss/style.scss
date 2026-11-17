@@ -14,6 +14,7 @@
 @use "@/modules/supported/supported";
 @use "@/modules/facts/facts";
 @use "@/modules/recent-news/recent-news";
+@use "@/modules/application/application";
 
 
 body::after {
