@@ -3,12 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Vite + SCSS</title>
+    <title>Services</title>
   </head>
   <body>
-    <section>{{> header/my-header }}</section>
-    <h2>About</h2>
-    <section>{{> footer/my-footer }}</section>
+    <div class="services-page">
+      {{> header/my-header }}
+      {{> services-main-menu/services-main-menu }}
+    </div>
+
+
+<!--  {{> footer/my-footer }}-->
     <script type="module" src="./src/js/main.ts"></script>
   </body>
 </html>
