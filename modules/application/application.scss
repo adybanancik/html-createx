@@ -1,46 +1,115 @@
 .application {
   margin-top: 248px;
+  padding: 80px 0;
+  background: url("/images/applicationbg.jpg") center / cover no-repeat;
 
-
+  &__inner {
+    width: 100%;
+    max-width: 495px;
+    margin-left: auto;
+    padding: 46px 39px;
+    border: 1px solid #e5e8ed;
+    border-radius: 4px;
+    background: #fff;
+    box-shadow:
+      0 60px 80px -20px rgba(30, 33, 44, 0.16),
+      0 26px 24px -10px rgba(30, 33, 44, 0.1),
+      0 12px 10px -6px rgba(30, 33, 44, 0.08),
+      0 4px 4px -4px rgba(30, 33, 44, 0.05);
+  }
 
   &__title {
-    text-align: center;
-    font-size: 28px;
+    margin-bottom: 24px;
     color: var(--accent);
+    font-size: 28px;
     font-weight: 700;
-  }
-
-  &__field {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 8px;
-  }
-
-
-  input {
-    display: flex;
-    width: 415px;
-    padding: 11px 331px 12px 16px;
-    align-items: center;
-    border-radius: 4px;
-    border: 1px solid  #D7DADD;
-    background: #F4F5F6;
+    line-height: 1.5;
+    text-align: center;
   }
 
   &__form {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 24px;
+    display: grid;
+    gap: 20px;
+    color: #424551;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  &__field {
+    display: grid;
+    gap: 8px;
+
+    input,
+    textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 15px;
+      border: 1px solid #d7dadd;
+      border-radius: 4px;
+      background: var(--contrast);
+      color: var(--accent);
+
+      &::placeholder {
+        color: #9a9ca5;
+        opacity: 1;
+      }
+    }
+
+    textarea {
+      display: block;
+      height: 66px;
+      resize: vertical;
+    }
   }
 
   &__check-box {
-    color: #424551;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+
+    input {
+      appearance: none;
+      flex: none;
+      width: 16px;
+      height: 16px;
+      margin: 3px 0 0;
+      border: 1px solid #d7dadd;
+      border-radius: 3px;
+      cursor: pointer;
+
+      &:checked {
+        border: 0;
+        background: url("/images/icons/application-checkbox-checked.svg") center no-repeat;
+      }
+    }
+  }
+
+  input:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+
+  &__send {
+    justify-self: center;
+    min-height: 44px;
+    margin-top: 6px;
+    padding: 0 31px;
     font-size: 14px;
-    font-weight: 400;
-    margin-right: 28px;
+  }
+
+  @media (max-width: 640px) {
+    margin-top: 80px;
+    padding: 48px 0;
+
+    &__inner {
+      margin-inline: auto;
+      padding: 32px 20px;
+    }
+
+    &__title {
+      font-size: 24px;
+    }
   }
 }

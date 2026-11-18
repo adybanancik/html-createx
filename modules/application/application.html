@@ -1,8 +1,8 @@
-<section class="application" aria-labelledby="Discuss"></section>
+<section class="application" aria-labelledby="application-title">
     <div class="container">
         <div class="application__inner">
-            <h1 class="application__title" id="application-title">A quick way to discuss details</h1>
-            <form  class="application__form" method="get">
+            <h2 class="application__title" id="application-title">A quick way to discuss details</h2>
+            <form class="application__form" method="get">
                 <div class="application__field">
                     <label for="application-name">Name*</label>
                     <input id="application-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
@@ -13,15 +13,18 @@
                 </div>
                 <div class="application__field">
                     <label for="application-email">Email</label>
-                    <input id="application-email" name="email" type="email" placeholder="Your Email" autocomplete="email" required>
+                    <input id="application-email" name="email" type="email" placeholder="Your working email" autocomplete="email" required>
                 </div>
                 <div class="application__field">
                     <label for="application-message">Message*</label>
-                    <input id="application-message" name="message" type="text" placeholder="Your message" required>
+                    <textarea id="application-message" name="message" placeholder="Your message" required></textarea>
                 </div>
-                <h2 class="application__check-box">I agree to receive communications from Createx <br>
-                    Construction Bureau</h2>
+                <label class="application__check-box">
+                    <input name="consent" type="checkbox">
+                    <span>I agree to receive communications from Createx Construction Bureau.</span>
+                </label>
                 <button class="btn btn--orange application__send" type="submit">Send request</button>
             </form>
         </div>
     </div>
+</section>
