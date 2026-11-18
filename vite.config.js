@@ -5,6 +5,14 @@ import handlebars from "vite-plugin-handlebars";
 
 export default defineConfig({
   base: "./",
+  build: {
+    rollupOptions: {
+      input: {
+        home: resolve(__dirname, "index.html"),
+        about: resolve(__dirname, "about.html"),
+      },
+    },
+  },
   resolve: {
     alias: {
       "@": resolve(__dirname),
