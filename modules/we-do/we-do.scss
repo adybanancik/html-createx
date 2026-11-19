@@ -1,0 +1,42 @@
+.we-do {
+
+  &__title {
+    color: var(--accent);
+    padding-top: 180px;
+    font-size: 46px;
+    font-weight: 700;
+  }
+
+  &__num {
+    margin-top: 60px;
+    font-size: 46px;
+    color: #d7dadd;
+    font-weight: 700;
+  }
+
+  &__description {
+    margin-top: 16px;
+    color: var(--accent);
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  &__subtext {
+    margin-top: 8px;
+    color: var(--accent-hover);
+    font-size: 16px;
+    font-weight: 400;
+  }
+
+  &__item {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  &__numred {
+    margin-top: 60px;
+    font-size: 46px;
+    color: var(--primary);
+    font-weight: 700;
+  }
+}
