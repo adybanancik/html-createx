@@ -1,0 +1,19 @@
+.pricing {
+
+
+  &__title {
+    padding-top: 80px;
+    color: var(--accent);
+    text-align: center;
+    font-size: 46px;
+    font-weight: 700;
+  }
+
+  &__subtitle {
+    padding-top: 24px;
+    color:  #787A80;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+  }
+}
