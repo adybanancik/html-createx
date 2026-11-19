@@ -4,21 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Createx</title>
-    <script type="module" crossorigin src="./assets/index-B7aGWCHw.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CvTfn2ok.css">
+    <script type="module" crossorigin src="./assets/main-DvIaH8DC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-BE3ab_5H.css">
   </head>
   <body>
     <header class="my-header">
   <div class="my-header__inner">
   <div class="logo">
-    <img src="./images/icons/logo.svg" alt="Createx" />
+    <img src="./images/icons/logo.svg" alt="Createx"/>
   </div>
   <ul class="main-menu">
     <li>
-      <a href="/">About Us</a>
+      <a href="/index.html">About Us</a>
     </li>
     <li>
-      <a href="/about.html">Services</a>
+      <a href="/services.html">Services</a>
     </li>
     <li>
       <a href="#">Work</a>
@@ -53,10 +53,10 @@
       <p class="home-intro__text">
         Cras ultrices leo vitae non viverra. Fringilla nisi quisque consequat, dignissim vitae proin ipsum sed. Pellentesque nec turpis purus eget pellentesque integer ipsum elementum felis.
       </p>
-      <footer class="home-intro__footer">
+      <div class="home-intro__footer">
         <a href="#about-createx" class="btn">Learn More About Us</a>
         <a href="#question-title" class="btn btn--orange">Submit Request</a>
-      </footer>
+      </div>
       <ol class="home-intro__indicators" aria-label="Indicatori slide">
         <li class="home-intro__indicator home-intro__indicator--active" aria-current="true">01</li>
         <li class="home-intro__indicator">02</li>
@@ -130,7 +130,7 @@
         </div>
         </div>
     </section>
-    <div class="services-section">
+    <div class="services-section" id="services">
         <div class="container">
             <div class="services-section__content">
                 <h1 class="services-section__title">Our Services</h1>
@@ -160,7 +160,7 @@
             </div>
         </div>
     </div>
-    <div class="our-work">
+    <div class="our-work" id="work">
         <div class="container">
             <div class="our-work__content">
                 <h1 class="our-work__title">Browse our selected projects<br>
@@ -261,7 +261,7 @@
                 </div>
             </div>
         </div>
-    </div>    <div class="recent-news">
+    </div>    <div class="recent-news" id="news">
         <div class="container">
             <div class="recent-news__content">
             <h1 class="recent-news__title">Recent news</h1>
@@ -312,10 +312,97 @@
             </div>
         </div>
     </div>
-    <!--<h3>Footer</h3>-->
+    <section class="application" id="contacts" aria-labelledby="application-title">
+        <div class="container">
+            <div class="application__inner">
+                <h2 class="application__title" id="application-title">A quick way to discuss details</h2>
+                <form class="application__form" method="get">
+                    <div class="application__field">
+                        <label for="application-name">Name*</label>
+                        <input id="application-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+                    </div>
+                    <div class="application__field">
+                        <label for="application-phone">Phone*</label>
+                        <input id="application-phone" name="phone" type="tel" placeholder="Your phone number" autocomplete="tel" required>
+                    </div>
+                    <div class="application__field">
+                        <label for="application-email">Email</label>
+                        <input id="application-email" name="email" type="email" placeholder="Your working email" autocomplete="email" required>
+                    </div>
+                    <div class="application__field">
+                        <label for="application-message">Message*</label>
+                        <textarea id="application-message" name="message" placeholder="Your message" required></textarea>
+                    </div>
+                    <label class="application__check-box">
+                        <input name="consent" type="checkbox">
+                        <span>I agree to receive communications from Createx Construction Bureau.</span>
+                    </label>
+                    <button class="btn btn--orange application__send" type="submit">Send request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__intro">
+                    <div class="footer__brand">
+                        <a href="/"><img src="./images/footer/logo.svg" width="142" height="24" alt="Createx"></a>
+                        <ul class="footer__icons" aria-label="Social media">
+                            <li><img src="./images/footer/whatsapp.svg" width="24" height="24" alt="WhatsApp"></li>
+                            <li><img src="./images/footer/messenger.svg" width="24" height="24" alt="Messenger"></li>
+                            <li><img src="./images/footer/facebook.svg" width="24" height="24" alt="Facebook"></li>
+                            <li><img src="./images/footer/twitter.svg" width="24" height="24" alt="Twitter"></li>
+                            <li><img src="./images/footer/youtube.svg" width="24" height="24" alt="YouTube"></li>
+                        </ul>
+                    </div>
+                    <p>Createx Construction Bureau has been successfully operating in&nbsp;the USA construction market since 2000. We are proud to offer you quality construction and exemplary service. Our mission is to set the highest standards for construction sphere.</p>
+                </div>
     
-    <!--Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut-->
-    <!--labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores-->
-    <!--et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.-->
+                <div class="footer__newsletter">
+                    <h2>Let’s stay in touch</h2>
+                    <form class="footer__form">
+                        <input type="email" name="email" autocomplete="email" aria-label="Your email address" aria-describedby="footer-newsletter-note" placeholder="Your email address" required>
+                        <button class="btn btn--orange" type="submit" disabled>Subscribe</button>
+                    </form>
+                    <p id="footer-newsletter-note">*Subscribe to our newsletter to receive communications and early updates from Createx Construction Bureau.</p>
+                </div>
+            </div>
+    
+            <div class="footer__details">
+                <div>
+                    <h2>Head office</h2>
+                    <address>
+                        <ul>
+                            <li>Address: <span>8502 Preston Rd. Inglewood, New York</span></li>
+                            <li>Call: <a href="tel:+14055550128">(405) 555-0128</a></li>
+                            <li>Email: <a href="mailto:hello@createx.com">hello@createx.com</a></li>
+                        </ul>
+                    </address>
+                </div>
+                <nav aria-labelledby="footer-company">
+                    <h2 id="footer-company">Who we are</h2>
+                    <ul>
+                        <li><a href="/index.html">About Us</a></li>
+                        <li>Available Positions</li>
+                        <li><a href="/#contacts">Contacts</a></li>
+                    </ul>
+                </nav>
+                <nav aria-labelledby="footer-experience">
+                    <h2 id="footer-experience">Our experience</h2>
+                    <ul>
+                        <li><a href="/#services">Services</a></li>
+                        <li><a href="/#work">Work</a></li>
+                        <li><a href="/#news">News</a></li>
+                    </ul>
+                </nav>
+            </div>
+    
+            <div class="footer__bottom">
+                <p>© All rights reserved. Made with <img src="./images/footer/heart.svg" width="16" height="16" alt="love"> by Createx Studio</p>
+                <a class="footer__top-link" href="#">Go to top <span><img src="./images/footer/up-chevron.svg" width="24" height="24" alt=""></span></a>
+            </div>
+        </div>
+    </footer>
   </body>
 </html>

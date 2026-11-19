@@ -1,0 +1,73 @@
+.benefits {
+  background-color: var(--accent);
+  margin-top: 120px;
+
+  &__title {
+    padding-top: 80px;
+    color: #FFF;
+    text-align: center;
+    font-size: 46px;
+    font-weight: 700;
+  }
+
+  &__text {
+    padding-top: 24px;
+    color: #FFF;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+    opacity: 0.6;
+  }
+
+  &__description {
+    text-align: center;
+    padding-top: 24px;
+    color: var(--white, #FFF);
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  &__subtext {
+    text-align: center;
+    padding-top: 8px;
+    color: var(--white, #FFF);
+    font-size: 16px;
+    font-weight: 400;
+    opacity: 0.6;
+  }
+
+  &__items {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 94px;
+  }
+
+  &__icon {
+    padding-top: 60px;
+    text-align: center;
+  }
+
+  &__item {
+    position: relative;
+  }
+
+  &__item + &__item::before {
+    content: "";
+    position: absolute;
+    left: -50px;
+    top: 50%;
+    width: 1px;
+    height: 100%;
+    opacity: 0.4;
+    background: linear-gradient(270deg, rgba(218, 219, 221, 0.00) 0%, rgba(218, 219, 221, 0.50) 12.33%, #DADBDD 51.91%, rgba(218, 219, 221, 0.50) 87.85%, rgba(218, 219, 221, 0.00) 100%);
+  }
+
+  &__button {
+    margin-top: 100px;
+    grid-column: 1/-1;
+    justify-self: center;
+    padding: 0 112px;
+
+  }
+
+}
