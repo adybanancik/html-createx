@@ -2,5 +2,18 @@
   padding-top: 120px;
   background: #F4F5F6;
 
+  &__title {
+    text-align: center;
+    color: var(--accent);
+    font-size: 46px;
+    font-weight: 700;
+  }
 
+  &__company {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding-top: 32px;
+  }
 }
