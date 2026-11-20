@@ -23,9 +23,6 @@
   &__intro {
     display: flex;
     gap: 8px;
-    color: #424551;
-    font-size: 14px;
-    line-height: 21px;
 
     strong { color: #9a9ca5; }
   }
@@ -44,6 +41,57 @@
     color: #787a80;
     font-size: 20px;
     line-height: 1.5;
+  }
+
+  &__tabs {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0px, 1fr));
+    gap: 20px;
+    padding-top: 120px;
+  }
+
+  &__tab-orange {
+    padding-top: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 4px;
+    background: var(--primary, #FF5A30);
+    box-shadow: 0 60px 80px -20px rgba(255, 90, 48, 0.16), 0 26px 24px -10px rgba(255, 90, 48, 0.10), 0 12px 10px -6px rgba(255, 90, 48, 0.08), 0 4px 4px -4px rgba(30, 33, 44, 0.05);
+  }
+
+
+  &__tab {
+    padding-top: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 4px;
+    background: var(--white, #FFF);
+    box-shadow: 0 80px 80px -20px rgba(154, 156, 165, 0.08), 0 30px 24px -10px rgba(154, 156, 165, 0.05), 0 12px 10px -6px rgba(154, 156, 165, 0.04), 0 4px 4px -4px rgba(30, 33, 44, 0.03);
+  }
+
+    &__tab-desc {
+      padding-bottom: 32px;
+      padding-top: 16px;
+      color: var(--gray-600, #9A9CA5);
+      text-align: center;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 160%; /* 25.6px */
+    }
+
+  &__text-orange {
+    padding-bottom: 32px;
+    padding-top: 16px;
+    color: var(--white, #FFF);
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 160%; /* 25.6px */
   }
 
 
