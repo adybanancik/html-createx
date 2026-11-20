@@ -1,0 +1,55 @@
+.port-grid {
+
+  &__cards {
+    padding-top: 120px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 30px;
+  }
+
+  &__card {
+    display: flex;
+    padding-bottom: 24px;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    border-radius: 4px;
+    background: var(--white, #FFF);
+    box-shadow: 0 80px 80px -20px rgba(154, 156, 165, 0.08), 0 30px 24px -10px rgba(154, 156, 165, 0.05), 0 12px 10px -6px rgba(154, 156, 165, 0.04), 0 4px 4px -4px rgba(30, 33, 44, 0.03);
+  }
+
+  &__subtext {
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  &__subtext-text {
+    color: var(--accent-hover);
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  &__card .btn {
+    background: transparent;
+    color: var(--primary);
+
+    &:hover {
+      background: transparent;
+    }
+  }
+
+  &__more {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding-top: 60px;
+  }
+
+  &__more-text {
+    color:  #424551;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 160%;
+  }
+}
