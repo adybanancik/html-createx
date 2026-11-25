@@ -1,0 +1,129 @@
+.send-cv {
+  width: min(486px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 47px;
+  overflow-y: auto;
+  border: 1px solid #e5e8ed;
+  border-radius: 4px;
+  background: #fff;
+  color: var(--accent);
+  box-shadow:
+    0 60px 80px -20px rgba(30, 33, 44, 0.16),
+    0 26px 24px -10px rgba(30, 33, 44, 0.1),
+    0 12px 10px -6px rgba(30, 33, 44, 0.08),
+    0 4px 4px -4px rgba(30, 33, 44, 0.05);
+
+  &::backdrop {
+    background: rgba(30, 33, 44, 0.75);
+  }
+
+  &__close {
+    position: absolute;
+    inset: 23px 23px auto auto;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+
+  &__title {
+    margin-bottom: 24px;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  &__form {
+    display: grid;
+    gap: 20px;
+    color: #424551;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  &__field {
+    display: grid;
+    gap: 8px;
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 15px;
+      border: 1px solid #d7dadd;
+      border-radius: 4px;
+      background: var(--contrast);
+      color: var(--accent);
+    }
+
+    input::placeholder,
+    textarea::placeholder,
+    select:invalid {
+      color: #9a9ca5;
+      opacity: 1;
+    }
+
+    select {
+      appearance: none;
+      padding-right: 40px;
+      background: var(--contrast) url("/images/icons/send-cv-chevron.svg") right 15px center no-repeat;
+    }
+
+    textarea {
+      min-height: 86px;
+      resize: vertical;
+    }
+  }
+
+  &__attachment {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-self: start;
+    gap: 12px;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 28px;
+    overflow-wrap: anywhere;
+
+    img {
+      flex: none;
+    }
+
+    input {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      opacity: 0;
+      cursor: pointer;
+    }
+  }
+
+  :focus-visible,
+  &__attachment:has(input:focus-visible) {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+
+  .send-cv__submit {
+    width: 100%;
+    min-height: 44px;
+    margin-top: 20px;
+    font-size: 14px;
+  }
+
+  &__status:empty {
+    display: none;
+  }
+
+  @media (max-width: 540px) {
+    padding: 44px 20px 24px;
+
+    &__close {
+      inset: 12px 12px auto auto;
+    }
+  }
+}

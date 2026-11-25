@@ -1,0 +1,40 @@
+<dialog class="send-cv" id="send-cv" aria-labelledby="send-cv-title">
+  <button class="send-cv__close" type="button" data-close-send-cv aria-label="Close">
+    <img src="/images/icons/send-cv-cross.svg" alt="">
+  </button>
+  <h2 class="send-cv__title" id="send-cv-title">Send your CV</h2>
+  <form class="send-cv__form" method="dialog">
+    <label class="send-cv__field">
+      Name*
+      <input name="name" placeholder="Your name" autocomplete="name" required>
+    </label>
+    <label class="send-cv__field">
+      Location*
+      <select name="location" required>
+        <option value="" disabled selected>Choose your location</option>
+        <option>New York</option>
+        <option>San Francisco</option>
+        <option>New Jersey</option>
+      </select>
+    </label>
+    <label class="send-cv__field">
+      Phone*
+      <input type="tel" name="phone" placeholder="Your phone number" autocomplete="tel" required>
+    </label>
+    <label class="send-cv__field">
+      Email*
+      <input type="email" name="email" placeholder="Your working email" autocomplete="email" required>
+    </label>
+    <label class="send-cv__field">
+      Covering letter
+      <textarea name="covering-letter" placeholder="Your covering letter"></textarea>
+    </label>
+    <label class="send-cv__attachment">
+      <img src="/images/icons/send-cv-attach.svg" alt="">
+      <span data-file-label>Attach your CV*</span>
+      <input type="file" name="cv" aria-label="Attach your CV" accept=".pdf,.doc,.docx" required>
+    </label>
+    <button class="btn btn--orange send-cv__submit" type="submit">Send</button>
+    <p class="send-cv__status" role="status"></p>
+  </form>
+</dialog>

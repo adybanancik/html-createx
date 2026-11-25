@@ -9,7 +9,8 @@ export default defineConfig({
     rollupOptions: {
       input: {
         home: resolve(__dirname, "index.html"),
-        about: resolve(__dirname, "services.html"),
+        services: resolve(__dirname, "services.html"),
+        about: resolve(__dirname, "about.html"),
       },
     },
   },
