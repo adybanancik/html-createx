@@ -1,0 +1,130 @@
+.contacts-form {
+  padding-block: clamp(64px, 8vw, 120px);
+
+  &__title {
+    text-align: center;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  &__subtitle {
+    margin: 24px auto clamp(32px, 5vw, 60px);
+    text-align: center;
+    color: #787a80;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  &__wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 0.825fr) minmax(0, 1fr);
+    gap: clamp(32px, 10vw, 135px);
+    align-items: start;
+  }
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 495 / 586;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  &__fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 30px;
+    color: #424551;
+    line-height: 1.6;
+
+    > label {
+      display: grid;
+      gap: 8px;
+
+      input,
+      select,
+      textarea {
+        width: 100%;
+        height: 52px;
+        padding: 0 16px;
+        border: 1px solid #d7dadd;
+        border-radius: 4px;
+        background-color: var(--contrast);
+        color: inherit;
+
+        &::placeholder {
+          color: #9a9ca5;
+        }
+      }
+
+      textarea {
+        height: 128px;
+        padding: 13px 16px;
+        resize: vertical;
+      }
+    }
+
+    fieldset,
+    legend {
+      min-width: 0;
+      margin: 0;
+      padding: 0;
+      border: 0;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin: 0;
+      width: 16px;
+      height: 16px;
+      flex: none;
+      accent-color: var(--primary);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+  }
+
+  &__choices,
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    label {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+    }
+  }
+
+  &__choices {
+    min-height: 52px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+  }
+
+  &__message,
+  &__actions {
+    grid-column: 1 / -1;
+  }
+
+  &__actions {
+    margin-top: 16px;
+    justify-content: space-between;
+    label {
+      max-width: 315px;
+      align-items: baseline;
+    }
+
+    button {
+      min-height: 52px;
+      min-width: 210px;
+    }
+  }
+
+}
